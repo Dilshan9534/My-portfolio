@@ -11,8 +11,8 @@ export const placeholderProfile = {
 };
 
 export const placeholderExperience = [
-  { id: 1, company: 'Company Name', role: 'Softe Engineer', start_date: '2023', end_date: 'Present', description: 'What you did and what you shipped, in a sentence or two.' },
-  { id: 2, company: 'Previous Company', role: 'Junior Developer', start_date: '2021', end_date: '2023', description: 'What you did and what you shipped, in a sentence or two.' },
+  { id: 1, company: 'NEEPCO Shillong', role: 'Software Developer Intern', start_date: 'JUNE 2026', end_date: 'AUG 2026', description: 'Developed and maintained modules of the NEEPCO Intranet Portal using Next.js and Chakra UI. Integrated the frontend with Strapi CMS through REST APIs to display dynamic content. Created and managed content types in Strapi for notices, circulars, and portal information. Worked with MySQL for data storage, retrieval, and database management. Collaborated with the development team to debug, test, and optimize application performance. Assisted in API integration and data fetching using asynchronous JavaScript. Participated in code reviews, bug fixing, and feature enhancements during the development lifecycle. Worked in a Linux/Windows development environment using Git for version control.'},
+  { id: 2, company: 'NIT Meghalaya', role: 'Developed a AI health care chat bot as a part of my academic project,using deep learing and natural language processing ' },
 ];
 
 export const placeholderProjects = [
