@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS profile (
   title VARCHAR(150) NOT NULL,
   bio TEXT NOT NULL,
   email VARCHAR(150) NOT NULL,
-  location VARCHAR(120),
+  location VARCHAR(120),ssss
   avatar_url VARCHAR(255),
   resume_url VARCHAR(255),
   github_url VARCHAR(255),

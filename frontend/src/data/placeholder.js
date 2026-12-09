@@ -11,7 +11,7 @@ export const placeholderProfile = {
 };
 
 export const placeholderExperience = [
-  { id: 1, company: 'Company Name', role: 'Software Engineer', start_date: '2023', end_date: 'Present', description: 'What you did and what you shipped, in a sentence or two.' },
+  { id: 1, company: 'Company Name', role: 'Softe Engineer', start_date: '2023', end_date: 'Present', description: 'What you did and what you shipped, in a sentence or two.' },
   { id: 2, company: 'Previous Company', role: 'Junior Developer', start_date: '2021', end_date: '2023', description: 'What you did and what you shipped, in a sentence or two.' },
 ];
 
